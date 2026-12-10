@@ -28,6 +28,7 @@
 | 路径 | 说明 |
 |---|---|
 | `guides/` | 单篇文档，一篇一个问题或一个主题 |
+| `guides/gemini-ineligible.md` | 会员开通后仍显示免费额度（account is ineligible）的三处地区信号与五步排查 |
 
 ## 免责
 
